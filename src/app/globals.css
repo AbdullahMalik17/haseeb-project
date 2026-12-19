@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #080d0b;
+  --bg-surface: #0f1714;
+  --bg-elevated: #14201b;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --baize-500: #10b981;
+  --baize-600: #059669;
+  --brass-400: #fbbf24;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: #f3f7f5;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(16, 185, 129, 0.12), transparent),
+    radial-gradient(ellipse 50% 40% at 95% 10%, rgba(245, 158, 11, 0.05), transparent);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.baize-felt {
+  background:
+    radial-gradient(circle at 50% 40%, rgba(16, 185, 129, 0.22), rgba(6, 78, 59, 0.35) 65%, rgba(4, 47, 36, 0.55) 100%);
+  box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.28), inset 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.baize-felt-occupied {
+  background:
+    radial-gradient(circle at 50% 40%, rgba(245, 158, 11, 0.18), rgba(120, 53, 15, 0.28) 65%, rgba(24, 15, 8, 0.55) 100%);
+  box-shadow: inset 0 0 0 1px rgba(245, 158, 11, 0.32), inset 0 2px 12px rgba(0, 0, 0, 0.45);
+}
